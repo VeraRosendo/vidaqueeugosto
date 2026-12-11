@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vidaqueeugosto.vercel.app/sitemap.xml
